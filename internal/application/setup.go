@@ -170,7 +170,7 @@ type LookView struct{ Name, What string }
 var looks = [Looks]LookView{
 	{"Wood", "Golden wood, slate and shell stones"},
 	{"Plain", "White paper, flat stones"},
-	{"High contrast", "Black and white, stronger lines"},
+	{"Colour", "Blue stones for Black, yellow for White"},
 }
 
 // EquipmentView is the page of looks with what else is chosen about a board.

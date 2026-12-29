@@ -644,12 +644,13 @@ Acceptance: board, komi, handicap and clocks are the same; Black and White are c
 ### 3.10 Boards and stones (1.0.0)
 
 **FR-100 Three looks** (Must, 1.0.0)
-InkGo shall offer three looks: Wood (golden wood with slate and shell stones), Plain (white paper with flat stones) and High
-contrast.
+InkGo shall offer three looks: Wood (golden wood with slate and shell stones), Plain (white paper with flat stones in black and white) and
+Colour (the same paper with blue stones for Black, yellow ones for White).
 Acceptance: each is drawn in the golden images; the page Boards and stones shows all three.
 
-**FR-101 High contrast** (Must, 1.0.0)
-The look High contrast shall use pure black and pure white alone: lines of 3 px, black stones filled, white stones with an edge of 5 px.
+**FR-101 Flat stones** (Must, 1.0.0)
+The looks Plain and Colour shall use pure hues alone: black lines of 3 px on white, each stone filled with one colour in a black edge of .058 of its
+square.
 Acceptance: a test tells Black, White and an empty point apart by grey alone.
 
 **FR-102 Star points** (Should, 1.0.0)

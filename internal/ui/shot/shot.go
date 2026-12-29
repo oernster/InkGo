@@ -120,7 +120,7 @@ const lessons = 12
 
 // All are the pages in the order they were drawn in, then those that were not.
 func All() []Sample {
-	const plain, contrast = int(application.Plain), int(application.HighContrast)
+	const plain, contrast = int(application.Plain), int(application.Colour)
 	at := func(k *sample.Kit, of ...tap.Tap) *application.Desk { return does(k, of...).Desk }
 	new := func(k *sample.Kit, of ...taps) *application.Desk {
 		does(k, tap.On(gamedesk.GoNew, 0))

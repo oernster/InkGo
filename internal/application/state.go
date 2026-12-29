@@ -48,7 +48,7 @@ type Look int
 const (
 	Wood Look = iota
 	Plain
-	HighContrast
+	Colour
 	Looks // the number of them
 )
 

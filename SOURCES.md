@@ -16,7 +16,7 @@ wood, the lines in the shell of a white stone, the shade and the light on both a
 | `board.jpg` | `2a0a126e0b8085c0d9f5d2347a7bd6afee875f64f660c132259f4f1df562b0a3` |
 | `white.png` | `48d2fe040ffa243e91d95297bc0fec8c4d1a508e35701de1e7460a85b76bca4f` |
 
-The other two looks, plain and high contrast, are drawn by the app as it runs, as are its signs.
+The other two looks, Plain and Colour, are drawn by the app as it runs, as are its signs.
 
 ## The icon
 

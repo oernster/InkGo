@@ -106,7 +106,7 @@ func TestAPictureThatIsMissing(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	want, _ := drawn(whole, application.HighContrast, 9)
+	want, _ := drawn(whole, application.Colour, 9)
 	good := fstest.MapFS{}
 	files, err := fs.Glob(art, "art/*")
 	if err != nil {
@@ -130,7 +130,7 @@ func TestAPictureThatIsMissing(t *testing.T) {
 			t.Errorf("%s: %v does not name it", name, err)
 		}
 		if got, _ := drawn(a, application.Wood, 9); !slices.Equal(got.Pix, want.Pix) {
-			t.Errorf("without %s the board is not the high contrast one", name)
+			t.Errorf("without %s the board is not the colour one", name)
 		}
 	}
 }

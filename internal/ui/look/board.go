@@ -71,9 +71,9 @@ func (a *Art) lines(c canvas.Canvas, b Placed, look application.Look, letters bo
 	c.Picture(a.ground(look, b.Side), image.Rect(0, 0, b.Side, b.Side).Add(b.At))
 	many, from := b.many()
 	g, s := b.grid(), b.scale()
-	width := 2.5
-	if look == application.HighContrast {
-		width = 3
+	width := 3.0
+	if look == application.Wood {
+		width = 2.5
 	}
 	width = max(1, width*min(1, s*1.15))
 	// a part runs on past its edge where the board does

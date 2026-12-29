@@ -51,7 +51,7 @@ likes a quiet game with no sound, no advert and no clock they did not ask for.
 - **Players** with names written by hand or typed, their results, a local rating for each size of board.
 - **Games** all kept, found by player, board, result and kind, played through move by move. An unfinished one can be deleted; a
   finished one stays.
-- **Three looks:** golden wood with slate and shell stones, a plain one, one of high contrast.
+- **Three looks:** golden wood with slate and shell stones, a plain one, one with blue and yellow stones.
 - **Notes by hand** on a finished game.
 - **How to play** in twelve short pages, each with a board.
 - **Turns with the tablet** between a landscape and a portrait layout.

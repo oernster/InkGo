@@ -1,5 +1,5 @@
 // Package look is what the board and the stones look like. The wooden board with its two stones are pictures made by
-// tools/looks.py; the plain and the high contrast ones are drawn here, in the hues the panel shows as they are.
+// tools/looks.py; the plain and the colour ones are drawn here, in the hues the panel shows as they are.
 package look
 
 import (
@@ -58,7 +58,7 @@ type Art struct {
 	bare     bool // a picture is missing
 }
 
-// New reads the pictures of the wood look. Where one cannot be read the error names it and the high contrast look,
+// New reads the pictures of the wood look. Where one cannot be read the error names it and the colour look,
 // which needs none, stands in for the wood one.
 func New(f *canvas.Fonts) (*Art, error) { return from(f, art) }
 
@@ -84,7 +84,7 @@ func from(f *canvas.Fonts, files fs.FS) (*Art, error) {
 // can is the look asked for, else the one that needs no picture.
 func (a *Art) can(look application.Look) application.Look {
 	if look == application.Wood && a.bare {
-		return application.HighContrast
+		return application.Colour
 	}
 	return look
 }
@@ -114,15 +114,18 @@ func (a *Art) stone(look application.Look, side goban.Side, px int) *image.RGBA 
 		img = image.NewRGBA(image.Rect(0, 0, k.px, k.px))
 		canvas.Over(a.fonts, img).Picture(a.pictures[stones[side]], img.Rect)
 	} else {
-		edge := 0.027 // of the square
-		if look == application.HighContrast {
-			edge = 0.058
+		const edge = 0.058 // of the square
+		dark, pale := theme.Black, theme.White
+		if look == application.Colour {
+			dark, pale = theme.Blue, theme.Yellow
 		}
 		c, n := canvas.New(a.fonts, k.px, k.px), float64(k.px)
 		c.Disc(n/2, n/2, radius*n, theme.Black)
+		fill := dark
 		if side == goban.White {
-			c.Disc(n/2, n/2, (radius-edge)*n, theme.White)
+			fill = pale
 		}
+		c.Disc(n/2, n/2, (radius-edge)*n, fill)
 		img = c.Img
 	}
 	a.stones[k] = img
@@ -139,11 +142,7 @@ func (a *Art) ground(look application.Look, side int) *image.RGBA {
 	if look == application.Wood {
 		img = canvas.Fit(a.pictures[ground], image.Pt(side, side))
 	} else {
-		const from = 2
-		edge := 3
-		if look == application.HighContrast {
-			edge = 5
-		}
+		const from, edge = 2, 5
 		c := canvas.NewWhite(a.fonts, side, side)
 		c.Fill(c.Img.Rect.Inset(from), theme.Black)
 		c.Fill(c.Img.Rect.Inset(from+edge), theme.White)

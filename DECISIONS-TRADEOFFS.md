@@ -94,7 +94,8 @@ so such a player is called by the colour of their stones there.
 ## Looks
 
 **A board that looks like wood, beside two that are plain.** Golden wood pleases the eye and reads well on this panel. One plain look
-and one of high contrast are there for whoever wants the lines alone.
+is there for whoever wants the lines alone. One has blue stones and yellow ones. Its colours are not those the sides are named after, so the
+page where a look is chosen says which is which.
 
 **The wood look is made beforehand.** The tablet would take too long to work out its grain. One picture serves every size of board, so
 the grain is finer on a small one.

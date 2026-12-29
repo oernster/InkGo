@@ -314,7 +314,7 @@ func TestLooks(t *testing.T) {
 	k := sample.New()
 	k.Do(gamedesk.GoLooks, 0)
 	v := k.Equipment()
-	if k.Look() != Wood || !k.Letters() || v.Looks[2].Name != "High contrast" || on(v.Turns) != "Still" || on(v.Letters) != "Shown" {
+	if k.Look() != Wood || !k.Letters() || v.Looks[2].Name != "Colour" || on(v.Turns) != "Still" || on(v.Letters) != "Shown" {
 		t.Errorf("%+v", v)
 	}
 	k.Do(gamedesk.SetLook, 1)
