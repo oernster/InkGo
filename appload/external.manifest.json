@@ -1,0 +1,8 @@
+{
+  "id": "inkgo",
+  "name": "InkGo",
+  "description": "A board for Go, also called Weiqi and Baduk: two people or the computer, clocks, kept games and local ratings.",
+  "application": "inkgo",
+  "qtfb": true,
+  "supportsRotation": true
+}
