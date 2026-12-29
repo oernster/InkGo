@@ -1,2 +1,2 @@
 # InkGo
-Go implementation and analysis for an eInk reMarkable Paper Pro device
+Go game implementation and analysis for an eInk reMarkable Paper Pro device
